@@ -1,22 +1,21 @@
 from tkinter import *
 from tkinter import messagebox
-from PIL import Image, ImageTk 
-
+import PIl
 root = Tk()
 root.title('Denomination Counter')
 root.configure(bg='light blue')
 root.geometry('650x400')
 
-upload = Image.open("/Users /yochan /Desktop /Python Coding /Tkinter Widgets /money.jpg ")
+upload = PIl.Image.open("/Users /yochan /Desktop /Python Coding /Tkinter Widgets /money.jpg ")
 upload = upload.resize((300, 300))
-image = ImageTk.photoImage(upload)
+image = PIl.ImageTk.photoImage(upload)
 Label = Label(root,image=image, bg='light blue')
 Label.place(x=100, y=20)
 
 label=Label(root,
     text="Hey user. Welcome to our Denomination counter Application.",
     bg='light blue')
-label1.place(relx=0.5, y=140, anchor=CENTER)
+label.place(relx=0.5, y=140, anchor=CENTER)
 
 def msg():
     MsgBox = messagebox.showinfo(
@@ -29,7 +28,7 @@ button1 = Button(root,
                  command=msg,
                  bg='brown',
                  fg='white')
-button.place(x=250, y=160)
+button1.place(x=250, y=160)
 
 def topwin():
     top = Toplevel()
@@ -76,9 +75,9 @@ def topwin():
     btn.place(x=240, y=120)
     lbl.place(x=140, y=170)
 
-    l1.place(x=180, y=200)
-    l2.place(x=180, y=230)
-    l3.place(x=180, y=260)
+    L1.place(x=180, y=200)
+    L2.place(x=180, y=230)
+    L3.place(x=180, y=260)
 
     t1.place(x=270, y=200)
     t2.place(x=270, y=230)
@@ -87,4 +86,3 @@ def topwin():
     top.mainloop()
 
 root.mainloop()
-
